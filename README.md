@@ -17,4 +17,4 @@ HTML5 · CSS3 · JavaScript · Python · Flask · REST APIs · Git · GitHub · 
 
 ## Connect with me
 - LinkedIn: https://www.linkedin.com/in/tanya-marshman-03423589
-- Email: tonyamarshman@yahoo.com
+- Email: tanyamarshman.dev@gmail.com
